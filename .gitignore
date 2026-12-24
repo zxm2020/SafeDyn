@@ -1,51 +1,30 @@
-# .gitignore for SafeDyn Method Repository
-
-# secrets
-.env
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
 *.key
-*token*
-*secret*
-credentials*
-
-# model weights
+*.pem
+known_hosts
+*.log
+*.zip
 *.pt
 *.pth
-*.ckpt
-*.bin
-*.safetensors
-*.tar
-
-# datasets / scenes
-data/
-datasets/
-scene_datasets/
-mp3d/
-*.glb
-*.navmesh
-*.json.gz
-
-# experiment outputs
-outputs/
-logs/
-wandb/
-runs/
+*.docx
 *.xlsx
 *.pdf
-*.png
-*.mp4
-
-# python/cache
-__pycache__/
-*.pyc
-.pytest_cache/
-.ipynb_checkpoints/
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+# Externally obtained software, scenes, observations and model outputs
+/src/ETPNav/
+/src/habitat-lab/
+/inputs/*
+!/inputs/seeds.txt
+/results/
+/round2/views*/
+/round2/etp*.csv
+/round2/render*.py
+/round2/policy*.py
+/round5/steps/
+/round5/*.csv
+/round*/data/
+/round*/tables/
