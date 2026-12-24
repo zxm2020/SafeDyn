@@ -1,14 +1,14 @@
 """Planar sanity experiment for chapter 5. No hardware, images or ETPNav inference."""
-from common import OUT,save,blocks
-from gateway import Gateway
+from src.common import OUT,save,blocks
+from src.gateway import Gateway
 import time,csv,math
 import numpy as np
 from scipy import sparse
 import osqp
-from safe_dyn_vln_guard.envs.scenarios import make_scenario
-from safe_dyn_vln_guard.tracking.kalman import ConstantVelocityKalman
-from safe_dyn_vln_guard.policies.base_policy import GoalFollowingVLNPolicy
-from safe_dyn_vln_guard.core.types import RobotState
+from src.guard.safe_dyn_vln_guard.envs.scenarios import make_scenario
+from src.guard.safe_dyn_vln_guard.tracking.kalman import ConstantVelocityKalman
+from src.guard.safe_dyn_vln_guard.policies.base_policy import GoalFollowingVLNPolicy
+from src.guard.safe_dyn_vln_guard.core.types import RobotState
 
 def norm(x):return np.linalg.norm(x,axis=-1)
 

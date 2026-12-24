@@ -5,8 +5,8 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from safe_dyn_vln_guard.core.geometry import wrap_angle
-from safe_dyn_vln_guard.core.types import Action, RobotState
+from src.guard.safe_dyn_vln_guard.core.geometry import wrap_angle
+from src.guard.safe_dyn_vln_guard.core.types import Action, RobotState
 
 
 @dataclass

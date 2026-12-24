@@ -1,5 +1,5 @@
 """Offline execution contract model. No device interface. Time relative to tick start, ms."""
-from common import save
+from src.common import save
 from dataclasses import dataclass,replace
 import hashlib,struct
 

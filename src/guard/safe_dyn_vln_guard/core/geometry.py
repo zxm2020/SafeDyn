@@ -5,7 +5,7 @@ from typing import Iterable, List
 
 import numpy as np
 
-from safe_dyn_vln_guard.core.types import Action, RobotState, TubeBatch
+from src.guard.safe_dyn_vln_guard.core.types import Action, RobotState, TubeBatch
 
 
 def wrap_angle(angle: float) -> float:

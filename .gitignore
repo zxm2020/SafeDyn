@@ -20,11 +20,5 @@ known_hosts
 /inputs/*
 !/inputs/seeds.txt
 /results/
-/round2/views*/
-/round2/etp*.csv
-/round2/render*.py
-/round2/policy*.py
-/round5/steps/
-/round5/*.csv
-/round*/data/
-/round*/tables/
+*.egg-info/
+.conda/

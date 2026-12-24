@@ -1,15 +1,11 @@
 """Unit tests for the software gateway and timing metrics. No simulator or GPU."""
-from pathlib import Path
 from dataclasses import replace
-import sys
 import unittest
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / part) for part in ("src", "round7")]
-from gateway import Gateway
-from stats import augment, timing
+from src.gateway import Gateway
+from experiments.deadline.report import augment, timing
 
 
 class Authorization(unittest.TestCase):

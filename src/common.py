@@ -2,7 +2,6 @@ import os,sys,csv,json,hashlib,re,gzip
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
-sys.path.insert(0,str(ROOT/'src/guard'))
 OUT=ROOT/'results'
 OUT.mkdir(exist_ok=True)
 def save(name,rows):

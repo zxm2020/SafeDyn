@@ -1,7 +1,7 @@
 """Runtime simulation and independent trajectory evaluation."""
-from common import *
-from digital import RobotState,path,norm,sweep,tubes,choose,repair,ConstantVelocityKalman,GoalFollowingVLNPolicy
-from gateway import Gateway
+from src.common import *
+from src.digital import RobotState,path,norm,sweep,tubes,choose,repair,ConstantVelocityKalman,GoalFollowingVLNPolicy
+from src.gateway import Gateway
 import math,time
 from functools import lru_cache
 routes=json.loads(Path('inputs/routes.json').read_text()) if Path('inputs/routes.json').exists() else {}
